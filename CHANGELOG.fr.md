@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=47dc75288cd41fb44f32f375c6da19c6751495bebd97337d45f6c3f3b36a29e4 -->
+<!-- phil-dev source-sha256=bb31703d4480c437e982a091bc67dd4a617a24737b3d5bad8fcf3685c034e246 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/virtual-queue` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-22
+
+### Corrigé
+
+- Un visiteur appelé a tout le temps prévu pour se présenter autour d'un changement d'heure, quand l'horloge est dans un
+  fuseau qui en a un : l'écart était d'une heure.
 
 ## 0.1.0-alpha - 2026-11-29
 

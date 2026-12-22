@@ -6,6 +6,13 @@ All notable changes to `phil/virtual-queue` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-22
+
+### Fixed
+
+- A called visitor has the whole time set to come around a change of time, when the clock runs in a timezone that has
+  one: it was an hour off.
+
 ## 0.1.0-alpha - 2026-11-29
 
 ### Added
